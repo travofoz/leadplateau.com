@@ -138,11 +138,11 @@ export default function Hero() {
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.8 + index * 0.1 }}
               >
-                <Card className="p-4 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 bg-card/50 backdrop-blur-sm">
+                <Card className="p-4 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-white/20 bg-black/30 backdrop-blur-md hover:bg-black/40">
                   <CardContent className="p-0 text-center space-y-2">
                     <div className="text-2xl">{service.icon}</div>
-                    <div className="font-semibold text-sm text-foreground">{service.label}</div>
-                    <div className="text-xs text-muted-foreground">{service.desc}</div>
+                    <div className="font-semibold text-sm text-white">{service.label}</div>
+                    <div className="text-xs text-white/70">{service.desc}</div>
                   </CardContent>
                 </Card>
               </motion.div>
@@ -184,18 +184,34 @@ export default function Hero() {
 
           {/* Trust indicators */}
           <motion.div 
-            className="pt-8 border-t border-border/30"
+            className="pt-8"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 1.4 }}
           >
-            <p className="text-sm text-muted-foreground mb-4">Trusted by businesses across industries</p>
-            <div className="flex justify-center items-center space-x-8 text-muted-foreground/60">
-              <span>✓ TCPA Compliant</span>
-              <span>✓ Real-time Delivery</span>
-              <span>✓ Quality Guaranteed</span>
-              <span>✓ 24/7 Support</span>
-            </div>
+            <Card className="bg-black/40 backdrop-blur-lg border-white/10 shadow-2xl">
+              <CardContent className="p-6">
+                <p className="text-sm text-white/80 mb-4 font-medium">Trusted by businesses across industries</p>
+                <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-8 text-white/90 font-medium">
+                  <span className="flex items-center gap-2">
+                    <span className="text-orange-400">✓</span>
+                    <span>TCPA Compliant</span>
+                  </span>
+                  <span className="flex items-center gap-2">
+                    <span className="text-orange-400">✓</span>
+                    <span>Real-time Delivery</span>
+                  </span>
+                  <span className="flex items-center gap-2">
+                    <span className="text-orange-400">✓</span>
+                    <span>Quality Guaranteed</span>
+                  </span>
+                  <span className="flex items-center gap-2">
+                    <span className="text-orange-400">✓</span>
+                    <span>24/7 Support</span>
+                  </span>
+                </div>
+              </CardContent>
+            </Card>
           </motion.div>
         </motion.div>
       </div>
