@@ -33,6 +33,7 @@ export default function DashboardLayout({ children }) {
     { href: '/dashboard', label: 'Overview', icon: '📊' },
     { href: '/dashboard/contacts', label: 'Contacts', icon: '👥' },
     { href: '/dashboard/opportunities', label: 'Opportunities', icon: '🤝' },
+    { href: '/dashboard/unsubscribes', label: 'Unsubscribes', icon: '📧' },
   ];
 
   const isActive = (href) => {
