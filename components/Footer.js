@@ -52,6 +52,11 @@ export default function Footer() {
                   Terms of Service
                 </Link>
               </li>
+              <li>
+                <Link href="/unsubscribe" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Unsubscribe
+                </Link>
+              </li>
             </ul>
           </div>
 
