@@ -28,7 +28,7 @@ export default function PrivacyPage() {
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">1. Introduction</h2>
               <p className="text-muted-foreground leading-relaxed">
-                This Privacy Policy explains how Lead Plateau ("we," "us," or "our") collects, uses, discloses, and safeguards your information when you visit our website at leadplateau.com. We are committed to protecting your privacy and ensuring the security of your personal information.
+                This Privacy Policy explains how Lead Plateau (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) collects, uses, discloses, and safeguards your information when you visit our website at leadplateau.com. We are committed to protecting your privacy and ensuring the security of your personal information.
               </p>
             </section>
 
@@ -109,7 +109,7 @@ export default function PrivacyPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl font-semibold text-foreground mb-4">7. Children's Privacy</h2>
+              <h2 className="text-2xl font-semibold text-foreground mb-4">7. Children&apos;s Privacy</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Our services are not directed to individuals under 18 years of age. We do not knowingly collect personal information from children under 18. If we become aware that we have collected personal information from a child under 18, we will take steps to delete such information.
               </p>

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -12,11 +12,7 @@ export default function OpportunityPage() {
   const [loading, setLoading] = useState(true);
   const [selectedCategory, setSelectedCategory] = useState('all');
 
-  useEffect(() => {
-    fetchOpportunities();
-  }, [selectedCategory]);
-
-  const fetchOpportunities = async () => {
+  const fetchOpportunities = useCallback(async () => {
     try {
       const params = new URLSearchParams({
         limit: '20',
@@ -35,7 +31,11 @@ export default function OpportunityPage() {
     } finally {
       setLoading(false);
     }
-  };
+  }, [selectedCategory]);
+
+  useEffect(() => {
+    fetchOpportunities();
+  }, [fetchOpportunities]);
 
   const categories = [
     'all',
@@ -205,7 +205,7 @@ export default function OpportunityPage() {
               <CardHeader>
                 <CardTitle className="text-2xl">Ready to Partner With Us?</CardTitle>
                 <CardDescription className="text-lg">
-                  Don't see an opportunity that fits? Let's discuss how we can work together 
+                  Don&apos;t see an opportunity that fits? Let&apos;s discuss how we can work together 
                   to create mutual value and drive growth for both our businesses.
                 </CardDescription>
               </CardHeader>

@@ -27,7 +27,7 @@ export default function TermsPage() {
             
             <section>
               <p className="text-muted-foreground leading-relaxed">
-                Lead Plateau owns and operates the website located at leadplateau.com (the "Site"). Lead Plateau provides and maintains this Site for your information, conditioned on your acceptance, without modification, of the terms, conditions and notices contained in these Terms of Use and in our Privacy Policy. By accessing and using the Site, you accept and agree without limitation to the following:
+                Lead Plateau owns and operates the website located at leadplateau.com (the &quot;Site&quot;). Lead Plateau provides and maintains this Site for your information, conditioned on your acceptance, without modification, of the terms, conditions and notices contained in these Terms of Use and in our Privacy Policy. By accessing and using the Site, you accept and agree without limitation to the following:
               </p>
             </section>
 
@@ -41,14 +41,14 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">E-Sign Consent</h2>
               <p className="text-muted-foreground leading-relaxed">
-                You agree that clicking "Submit" or any similar button acts as your electronic signature. You further consent that we and any business or service provider we share your request with can communicate with you electronically and that any required disclosures may be provided to you electronically. You also confirm that you have the ability to access documents electronically, including the ability to view and save PDF files.
+                You agree that clicking &quot;Submit&quot; or any similar button acts as your electronic signature. You further consent that we and any business or service provider we share your request with can communicate with you electronically and that any required disclosures may be provided to you electronically. You also confirm that you have the ability to access documents electronically, including the ability to view and save PDF files.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">SMS Terms and Conditions</h2>
               <p className="text-muted-foreground leading-relaxed">
-                By clicking "Submit", I agree to receive informational, promotional or marketing related SMS messages from Lead Plateau and marketing partners. This is a standard rate subscription service available on most carriers including U.S. Cellular, AT&T, Cellular One, T-Mobile, Sprint, Boost, MetroPCS, Verizon Wireless, Alltel Wireless and Virgin Mobile. Msg&Data Rates May Apply. Requires text-enabled handset. Carriers are not liable for delayed or undelivered messages. You may cancel your subscription by texting STOP in response to the message you receive. You can also get info directly on your phone by texting HELP in response to the message you receive. Service will continue until customer cancels.
+                By clicking &quot;Submit&quot;, I agree to receive informational, promotional or marketing related SMS messages from Lead Plateau and marketing partners. This is a standard rate subscription service available on most carriers including U.S. Cellular, AT&amp;T, Cellular One, T-Mobile, Sprint, Boost, MetroPCS, Verizon Wireless, Alltel Wireless and Virgin Mobile. Msg&amp;Data Rates May Apply. Requires text-enabled handset. Carriers are not liable for delayed or undelivered messages. You may cancel your subscription by texting STOP in response to the message you receive. You can also get info directly on your phone by texting HELP in response to the message you receive. Service will continue until customer cancels.
               </p>
             </section>
 
@@ -62,7 +62,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">Service Inquiry Policy</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Lead Plateau reserves the right to reject your inquiry at any time for any reason not prohibited by law. Lead Plateau may require additional information or verification before your form is accepted. When you submit your information through a form on our Site, you will be connected with a business or service provider for further consideration based on the business's or service provider's policies and procedures. This does not mean your service request has been approved. Service approval is solely the business's or service provider's decision. Lead Plateau is not responsible for taking, approving or denying your form. By submitting your information, you agree that if we cannot find a business or service provider that can offer you the type of service you initially requested, we will search our network to see if we can find other businesses or service providers with different services to help you.
+                Lead Plateau reserves the right to reject your inquiry at any time for any reason not prohibited by law. Lead Plateau may require additional information or verification before your form is accepted. When you submit your information through a form on our Site, you will be connected with a business or service provider for further consideration based on the business&apos;s or service provider&apos;s policies and procedures. This does not mean your service request has been approved. Service approval is solely the business&apos;s or service provider&apos;s decision. Lead Plateau is not responsible for taking, approving or denying your form. By submitting your information, you agree that if we cannot find a business or service provider that can offer you the type of service you initially requested, we will search our network to see if we can find other businesses or service providers with different services to help you.
               </p>
             </section>
 
@@ -76,7 +76,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">Compliance with Laws</h2>
               <p className="text-muted-foreground leading-relaxed">
-                You agree to comply with all applicable laws, statutes, ordinances and regulations regarding your use of this Site and your acceptance or purchase of products or services through any of this Site's third party vendors. Lead Plateau may, in its sole discretion, report actual or perceived violations of law to law enforcement or other authorities.
+                You agree to comply with all applicable laws, statutes, ordinances and regulations regarding your use of this Site and your acceptance or purchase of products or services through any of this Site&apos;s third party vendors. Lead Plateau may, in its sole discretion, report actual or perceived violations of law to law enforcement or other authorities.
               </p>
             </section>
 
@@ -93,14 +93,14 @@ export default function TermsPage() {
                 Lead Plateau uses commercially reasonable efforts to ensure that the information on this Site is accurate, but accuracy is not guaranteed. Lead Plateau makes no representations regarding your use of this Site or results that you may or may not obtain through such use.
               </p>
               <p className="text-muted-foreground leading-relaxed font-semibold">
-                NEITHER LEAD PLATEAU NOR ANY OTHER PARTY INVOLVED IN CREATING, PRODUCING OR DELIVERING THIS SITE SHALL BE LIABLE FOR ANY DIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, INDIRECT OR PUNITIVE DAMAGES ARISING OUT OF YOUR ACCESS TO, OR USE OF, THIS SITE. EVERYTHING ON THIS SITE IS PROVIDED "AS IS" AND WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, ANY IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT.
+                NEITHER LEAD PLATEAU NOR ANY OTHER PARTY INVOLVED IN CREATING, PRODUCING OR DELIVERING THIS SITE SHALL BE LIABLE FOR ANY DIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, INDIRECT OR PUNITIVE DAMAGES ARISING OUT OF YOUR ACCESS TO, OR USE OF, THIS SITE. EVERYTHING ON THIS SITE IS PROVIDED &quot;AS IS&quot; AND WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, ANY IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">Privacy</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Lead Plateau's Privacy Policy, which is incorporated herein by reference, is applicable to any data supplied through this Site. The Privacy Policy sets out your rights and our responsibilities regarding your personal information.
+                Lead Plateau&apos;s Privacy Policy, which is incorporated herein by reference, is applicable to any data supplied through this Site. The Privacy Policy sets out your rights and our responsibilities regarding your personal information.
               </p>
             </section>
 

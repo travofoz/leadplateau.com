@@ -25,10 +25,10 @@ export default function ContactPage() {
           {/* Header */}
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-              Let's Scale Your Business
+              Let&apos;s Scale Your Business
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Ready to break through your growth plateau? Get in touch and let's discuss 
+              Ready to break through your growth plateau? Get in touch and let&apos;s discuss 
               how our premium lead generation services can help you reach new heights.
             </p>
           </div>
@@ -43,7 +43,7 @@ export default function ContactPage() {
                 <div className="text-3xl mb-4">🚀</div>
                 <h3 className="font-semibold mb-2">Quick Response</h3>
                 <p className="text-sm text-muted-foreground">
-                  We'll get back to you within 24 hours to discuss your needs
+                  We&apos;ll get back to you within 24 hours to discuss your needs
                 </p>
               </CardContent>
             </Card>
