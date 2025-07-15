@@ -172,7 +172,7 @@ export default function ContactForm({ className = '', showCard = true }) {
           <CardHeader className="text-center">
             <CardTitle className="text-2xl font-bold">Ready to Scale Your Business?</CardTitle>
             <CardDescription className="text-lg">
-              Get in touch and let's discuss how we can help you reach your lead generation goals.
+              Get in touch and let&apos;s discuss how we can help you reach your lead generation goals.
             </CardDescription>
           </CardHeader>
           <CardContent>
