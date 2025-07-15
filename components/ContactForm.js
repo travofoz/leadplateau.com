@@ -143,7 +143,7 @@ export default function ContactForm({ className = '', showCard = true }) {
       });
 
       if (response.ok) {
-        toast.success('Thank you! We\'ll be in touch soon. Redirecting to home...');
+        toast.success(&apos;Thank you! We&apos;ll be in touch soon. Redirecting to home...&apos;);
         form.reset();
         // Redirect to home page after brief delay
         setTimeout(() => {

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -28,11 +28,7 @@ export default function UnsubscribesManagement() {
   });
   const [expandedRow, setExpandedRow] = useState(null);
 
-  useEffect(() => {
-    fetchUnsubscribes();
-  }, [currentPage, filters]);
-
-  const fetchUnsubscribes = async () => {
+  const fetchUnsubscribes = useCallback(async () => {
     setLoading(true);
     try {
       const params = new URLSearchParams({
@@ -57,7 +53,11 @@ export default function UnsubscribesManagement() {
     } finally {
       setLoading(false);
     }
-  };
+  }, [currentPage, filters]);
+
+  useEffect(() => {
+    fetchUnsubscribes();
+  }, [fetchUnsubscribes]);
 
   const deleteUnsubscribe = async (id) => {
     if (!confirm('Are you sure you want to delete this unsubscribe record?')) {

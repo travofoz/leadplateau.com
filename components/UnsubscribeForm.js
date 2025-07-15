@@ -160,7 +160,7 @@ export default function UnsubscribeForm({ className = '' }) {
           <CardHeader className="text-center">
             <CardTitle className="text-2xl font-bold text-green-600">Unsubscribed Successfully</CardTitle>
             <CardDescription className="text-lg">
-              You have been removed from our mailing list. We're sorry to see you go!
+              You have been removed from our mailing list. We&apos;re sorry to see you go!
             </CardDescription>
           </CardHeader>
           <CardContent className="text-center space-y-4">
@@ -191,7 +191,7 @@ export default function UnsubscribeForm({ className = '' }) {
         <CardHeader className="text-center">
           <CardTitle className="text-2xl font-bold">Unsubscribe from Our Mailing List</CardTitle>
           <CardDescription className="text-lg">
-            We're sorry to see you go. Please let us know why you're unsubscribing so we can improve our service.
+            We&apos;re sorry to see you go. Please let us know why you&apos;re unsubscribing so we can improve our service.
           </CardDescription>
         </CardHeader>
         <CardContent>

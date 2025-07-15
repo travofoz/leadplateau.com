@@ -141,7 +141,7 @@ export default function ExportButton({ filters = {}, disabled = false }) {
               <p>{getFormatDescription()}</p>
               {selectedFormat === 'full' && (
                 <p className="text-orange-600 font-medium text-sm">
-                  ⚠️ This export contains sensitive personal data. Ensure compliance with your organization's data handling policies.
+                  ⚠️ This export contains sensitive personal data. Ensure compliance with your organization&apos;s data handling policies.
                 </p>
               )}
             </AlertDialogDescription>

@@ -15,7 +15,7 @@ export default function UnsubscribePage() {
         <div className="max-w-2xl mx-auto mt-8 p-6 bg-muted/50 rounded-lg">
           <p className="text-sm text-muted-foreground leading-relaxed">
             It may take up to 7 business days to remove you from our mailing list. If you continue to receive emails 
-            after this time, please don't hesitate to contact us using the contact form on our website.
+            after this time, please don&apos;t hesitate to contact us using the contact form on our website.
           </p>
         </div>
       </div>
