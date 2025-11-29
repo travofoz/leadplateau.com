@@ -36,6 +36,24 @@ export default function ContactPage() {
           {/* Contact Form */}
           <ContactForm className="mb-12" />
 
+          {/* Contact Information */}
+          <Card className="text-center mb-6">
+            <CardContent className="p-6">
+              <h3 className="font-semibold mb-4">Contact Information</h3>
+              <div className="space-y-2 text-sm text-muted-foreground">
+                <div>
+                  <strong>Phone:</strong> 302-274-0350
+                </div>
+                <div>
+                  <strong>Email:</strong> support@leadplateau.com
+                </div>
+                <div>
+                  <strong>Address:</strong> 8 The Green, Suite 4000, Dover, DE 19901
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
           {/* Additional Information */}
           <div className="grid md:grid-cols-3 gap-6 mt-12">
             <Card className="text-center">

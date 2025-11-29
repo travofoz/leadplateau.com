@@ -1,4 +1,3 @@
-import { Metadata } from 'next';
 import UnsubscribeForm from '@/components/UnsubscribeForm';
 
 export const metadata = {
